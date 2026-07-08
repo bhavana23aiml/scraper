@@ -1,0 +1,5 @@
+[2026-07-08 12:13:14] Page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/in/satyanadella/", waiting until "networkidle"
+
+[2026-07-08 17:18:14] 'str' object has no attribute 'get'

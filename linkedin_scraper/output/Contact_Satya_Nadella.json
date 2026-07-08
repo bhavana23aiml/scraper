@@ -1,0 +1,37 @@
+{
+    "full_name": "Contact Satya Nadella",
+    "headline": "www.linkedin.com/in/satyanadella Chairman and CEO at Microsoft",
+    "about": "",
+    "experience": [
+        {
+            "title": "Microsoft",
+            "company": "Chairman and CEO",
+            "duration": "February 2014 - Present (12 years 6 months)"
+        },
+        {
+            "title": "University of Chicago",
+            "company": "Member Board Of Trustees",
+            "duration": "2018 - Present (8 years)"
+        },
+        {
+            "title": "Starbucks",
+            "company": "Board Member",
+            "duration": "2017 - 2024 (7 years)"
+        },
+        {
+            "title": "The Business Council U.S.",
+            "company": "Chairman",
+            "duration": "2021 - 2023 (2 years)"
+        },
+        {
+            "title": "Fred Hutch",
+            "company": "Board Member",
+            "duration": "2016 - 2022 (6 years)"
+        }
+    ],
+    "education": [],
+    "skills": [],
+    "certifications": [],
+    "projects": [],
+    "languages": []
+}
